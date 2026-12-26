@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-QKP-PRISM or these verified Billionnet-Soutif QKP certificates, please cite this repository."
+title: "BW-QKP-PRISM: Clean-Room Native C++20 Caprara-Pisinger-Toth Lagrangian Dual Fixing, O(1)-Gain Breakout Local Search, Memetic Path-Relinking, and Exact RLT-1 Core Polish on All 100 Official Billionnet-Soutif QKP Instances"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://github.com/c1theo/BW-QKP-PRISM"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai)"
